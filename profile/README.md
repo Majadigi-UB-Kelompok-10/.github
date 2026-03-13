@@ -16,12 +16,12 @@ Majadigi is designed to eliminate the fragmentation of government services. By u
 🛠️ Technology Stack
 
 We leverage modern tools to ensure the app is fast, maintainable, and beautiful:
-Component	Technology
-Frontend:	[Flutter (Dart)](flutter.dev)
-State Management:	[Riverpod](riverpod.dev)
-Cache & Internet Request Manager: [Dio](pub.dev/packages/dio)
-Server-Driven User Interface (SDUI): [Stac](stac.dev)
-Database: [Supabase PostgreSQL](supabase.com)
+- Modular Dependency Injection Architecture
+- Frontend:	[Flutter (Dart)](flutter.dev)
+- State Management:	[Riverpod](riverpod.dev)
+- Cache & Internet Request Manager: [Dio](pub.dev/packages/dio)
+- Server-Driven User Interface (SDUI): [Stac](stac.dev)
+- Database: [Supabase PostgreSQL](supabase.com)
 
 📂 Repository Structure
 - majadigi-flutter-app: The core Flutter application for Android and iOS.
